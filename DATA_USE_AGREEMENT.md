@@ -20,4 +20,4 @@ Breaches. Report any loss of or unauthorized access to the data to the contact a
 
 Access may be revoked if these terms are breached. The data are provided "as is", without warranty; the data owners and KAAUH accept no liability for their use. This agreement does not transfer ownership of the data or give the data owners any rights over your results.
 
-Access is granted to every requester who provides their full name and institutional e-mail and accepts these terms; the research purpose is not assessed.
+Access is granted to every requester who provides their full name and institutional e-mail and accepts these terms.
