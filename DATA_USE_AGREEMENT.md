@@ -1,12 +1,11 @@
 # HALO-EEG Data Use Agreement
 
-**Version 1.0 — [Month YYYY]**
+**Version 1.0 — [Dec 2026]**
 
 **Dataset:** HALO-EEG: Hierarchically Annotated and Spatially Localized EEG for Epileptiform Abnormality Detection
 **DOI:** [10.5281/zenodo.24048460](https://doi.org/10.5281/zenodo.24048460)
-**Data owners:** The HALO-EEG authors (contact: [corresponding author e-mail])
 
-The HALO-EEG dataset contains de-identified clinical electroencephalography (EEG) recordings and expert annotations collected at King Abdullah bin Abdulaziz University Hospital (KAAUH), Riyadh, Saudi Arabia, under approval of the KAAUH Institutional Review Board (KACST registration HA-01-R-104; IRB log no. 26-0043). Although the data have been de-identified, they describe real patients and include health information. This agreement exists to protect those patients.
+The HALO-EEG dataset contains de-identified clinical electroencephalography (EEG) recordings and expert annotations collected at University Hospital , Riyadh, Saudi Arabia, under approval of the Institutional Review Board (KACST registration HA-01-R-104; IRB log no. 26-0043). Although the data have been de-identified, they describe real patients and include health information. This agreement exists to protect those patients.
 
 By requesting access to the dataset, you (the "User") confirm that you have read and agree to the terms below. Each person who will handle the data must request access and accept this agreement individually.
 
@@ -26,7 +25,7 @@ By requesting access to the dataset, you (the "User") confirm that you have read
 
 ## 3. Permitted use and research outputs
 
-3.1 You may use the data for research, analysis, teaching, and the development and validation of methods, algorithms and models, including in commercial research and development, provided that use complies with every other term of this agreement.
+3.1 You may use the data for research, analysis, teaching, and the development and validation of methods, algorithms and models.
 
 3.2 You may freely publish and share results, figures, summary statistics, trained models, software and other outputs derived from the data, provided they do not contain or allow reconstruction of the original recordings or annotations, and do not allow any individual to be identified.
 
@@ -46,7 +45,7 @@ By requesting access to the dataset, you (the "User") confirm that you have read
 
 ## 6. Citation
 
-6.1 Any publication, presentation, software or other work that uses the data will cite the dataset (DOI above) and its associated Data Descriptor article [full reference to be added after publication] in its reference list.
+6.1 Any publication, presentation, software or other work that uses the data will cite the dataset (DOI above) and this article (https://doi.org/10.3390/diagnostics16030492)] in its reference list.
 
 ## 7. Breach of this agreement
 
@@ -56,7 +55,7 @@ By requesting access to the dataset, you (the "User") confirm that you have read
 
 8.1 The data are provided "as is", without warranty of any kind, including accuracy, completeness or fitness for a particular purpose. Expert annotations reflect clinical judgement and may contain errors.
 
-8.2 The data owners, KAAUH and their institutions are not liable for any loss or damage arising from the use of the data.
+8.2 The data owners, and their institutions are not liable for any loss or damage arising from the use of the data.
 
 ## 9. Intellectual property
 
