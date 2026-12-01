@@ -11,7 +11,7 @@ HALO-EEG contains de-identified clinical EEG recordings and annotations collecte
 2. No redistribution. Do not share the data with anyone who has not requested access and accepted this agreement. Each team member must request access individually.
 3. Permitted use. Use the data for research, teaching and method development, including commercial research and development. Results, figures, trained models and code may be shared freely, provided they do not contain or allow reconstruction of the original data. Do not use the data for clinical decisions about any individual.
 4. Security. Store the data on secure, access-controlled systems, and delete all copies when you no longer need them.
-Breaches. Report any loss of or unauthorized access to the data to the contact above within 5 working days.
+Breaches. Report any loss of or unauthorized access to the data to the contact above within 10 working days.
 5. Citation. Cite the dataset and and this article (https://doi.org/10.3390/diagnostics16030492) in any work that uses the data.
 
 
